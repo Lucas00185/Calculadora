@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Examen Segundo Parcial</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body style="background-color: deepskyblue">
+    <div class="container mt-5">
+      <div class="card mx-auto rounded-4 p-2" style="max-width: 600px">
+        <div class="bg-primary text-center text-white mb-3 p-2 rounded-4">
+          <h1>Calculadora Básica</h1>
+        </div>
+
+        <div class="mb-3 p-2">
+          <label for="">Primer Número:</label>
+          <input type="number" id="num1" class="form-control" />
+        </div>
+
+        <div class="mb-3 p-2">
+          <label for="">Segundo Número:</label>
+          <input type="number" id="num2" class="form-control" />
+        </div>
+
+        <div class="mb-3 p-2 mx-auto">
+          <button class="btn btn-success btn-lg" onclick="sumar()">
+            Sumar
+          </button>
+          <button class="btn btn-warning btn-lg" onclick="restar()">
+            Restar
+          </button>
+          <button class="btn btn-info btn-lg" onclick="multiplicar()">
+            Multiplicar
+          </button>
+          <button class="btn btn-danger btn-lg" onclick="dividir()">
+            Dividir
+          </button>
+        </div>
+
+        <div class="p-2">
+          <label for="">Resultado:</label>
+          <input type="text" id="resultado" class="form-control" disabled />
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+
+    <script src="operaciones.js"></script>
+  </body>
+</html>
